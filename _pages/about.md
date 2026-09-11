@@ -33,6 +33,7 @@ How can machines acquire human-like understanding of the physical world? We inve
 3. **Physics-informed AI**: Integrating physical laws with foundation models for scientific discovery.
 
 Representative fundings and awards:
+- 国家自然科学基金面上项目、青年项目
 - 湖南省人工智能学会科学技术一等奖
 - 国防科技大学基石基金
 - 国防科技大学青年创新奖一等奖
